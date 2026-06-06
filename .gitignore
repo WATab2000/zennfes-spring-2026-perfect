@@ -1,0 +1,17 @@
+# 環境・シークレット
+.env
+
+# 生成ファイル
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Claude Code ローカル設定（APIキー・ローカルパスを含む）
+.claude/settings.local.json
